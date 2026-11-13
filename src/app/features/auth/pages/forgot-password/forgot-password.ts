@@ -9,6 +9,6 @@ import { MatIconModule } from '@angular/material/icon';
   templateUrl: './forgot-password.html',
   styleUrl: './forgot-password.scss',
   standalone: true,
-  imports: [ MatIconModule],
+  imports: [ MatIconModule]
 })
 export class ForgotPasswordComponent {}
