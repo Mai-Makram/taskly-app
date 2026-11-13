@@ -3,9 +3,10 @@ import { AuthStore } from '../services/auth-store.service';
 import { AuthService } from '../services/auth.service'; // استدعاء الـ AuthService اللي فيه دالة الـ refreshToken
 import { inject } from '@angular/core';
 import { catchError, switchMap, throwError } from 'rxjs';
+import { environment } from '../../../environments/environment';
 
 export const authInterceptor: HttpInterceptorFn = (req, next) => {
-  const apiKey = 'sb_publishable_TFhunEQzIbw6Dors_eHt9g_62kzM-ov'; // ضيفي الـ API Key بتاعك
+  const apiKey = environment.apiKey; // ضيفي الـ API Key بتاعك
 
   const authStore = inject(AuthStore);
   const authService = inject(AuthService);
