@@ -1,0 +1,10 @@
+{
+  "/api": {
+    "target": "https://xlbgqthdaixjwhkpcdxt.supabase.co/rest/v1",
+    "secure": true,
+    "changeOrigin": true,
+    "pathRewrite": {
+      "^/api": ""
+    }
+  }
+}
